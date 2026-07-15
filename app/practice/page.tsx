@@ -99,7 +99,7 @@ int main() {
         className={`w-full text-left px-3 py-2 rounded-md transition
         ${
           selectedQuestion.id === question.id &&
-          selectedQuestion.topic === question.topic
+          selectedQuestion.topic === topic
             ? "bg-blue-600 text-white"
             : "hover:bg-gray-100 text-gray-700"
         }`}
