@@ -35,7 +35,7 @@ export default function Signup() {
       setSuccess("Account Created Successfully");
 
       setTimeout(() => {
-        router.push("/dashboard");
+        router.push("/dashboard/page.tsx");
       }, 1000);
     } catch (err: any) {
       switch (err.code) {

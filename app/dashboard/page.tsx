@@ -38,13 +38,7 @@ useEffect(() => {
     });
 }, []);
 
-  if (!topUser) {
-    return (
-      <div className="flex items-center justify-center min-h-screen text-xl">
-        Loading...
-      </div>
-    );
-  }
+  
 
   return (
     <div className="flex min-h-screen bg-gray-100">
@@ -54,10 +48,9 @@ useEffect(() => {
         <Header />
 
         <div className="p-8">
-
-          <h1 className="text-4xl font-bold">
-            Welcome Back, {topUser.name} 👋
-          </h1>
+<h1 className="text-4xl font-bold">
+  Welcome Back, {topUser?.name || "User"} 👋
+</h1>
 
           <p className="text-gray-500 mt-2 mb-8">
             Let's continue your learning journey.
@@ -68,12 +61,12 @@ useEffect(() => {
           <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-6">
 
             <div className="bg-white rounded-xl shadow p-6">
-              <h2 className="text-3xl font-bold">🔥 {topUser.streak}</h2>
+              <h2 className="text-3xl font-bold">🔥 {topUser?.streak || 0}</h2>
               <p className="text-gray-500">Day Streak</p>
             </div>
 
             <div className="bg-white rounded-xl shadow p-6">
-              <h2 className="text-3xl font-bold">🏆 {topUser.points}</h2>
+              <h2 className="text-3xl font-bold">🏆 {topUser?.points || 0}</h2>
               <p className="text-gray-500">Total Points</p>
             </div>
 
